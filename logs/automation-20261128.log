@@ -2,3 +2,5 @@
 14:20:59.490 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
   C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
 
+17:35:06.045 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+17:36:38.712 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"

@@ -1,13 +1,14 @@
+testCases\ProductSearchTest.class
 pageObjects\HomePage.class
 pageObjects\MyAccountPage.class
 utilities\ExcelUtility.class
 testBase\BaseClass.class
 pageObjects\AccountRegistrationPage.class
+testCases\AccountRegistrationTest.class
 testCases\TC002_LoginTest.class
-testCases\TC001_AccountRegistrationTest.class
 pageObjects\LoginPage.class
 pageObjects\BasePage.class
 testCases\TC003_LoginDDT.class
-testCases\TC004_Search.class
 utilities\ExtentReportManager.class
 utilities\DataProviders.class
+pageObjects\SearchPage.class
