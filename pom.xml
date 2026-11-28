@@ -21,7 +21,7 @@
           <version>3.5.2</version>
           <configuration>
              <suiteXmlFiles>
-               <suiteXmlFile>parallel.xml</suiteXmlFile>
+               <suiteXmlFile>master.xml</suiteXmlFile>
              </suiteXmlFiles>
           </configuration>
         </plugin>
