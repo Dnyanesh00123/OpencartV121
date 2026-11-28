@@ -1,0 +1,101 @@
+15:56:43.951 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+15:57:51.077 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+15:57:51.357 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+15:58:01.385 [main] INFO  testCases.AccountRegistrationTest - ***Starting TC001_AccountRegistrationTest***
+15:58:01.498 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+15:58:01.899 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+15:58:01.909 [main] INFO  testCases.AccountRegistrationTest - Providing customer details
+15:58:04.979 [main] INFO  testCases.AccountRegistrationTest - ***Starting TC001_AccountRegistrationTest***
+15:58:05.019 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+15:58:05.428 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+15:58:05.431 [main] INFO  testCases.AccountRegistrationTest - Providing customer details
+15:58:07.237 [main] INFO  testCases.AccountRegistrationTest - Validating expected message
+15:58:11.271 [main] INFO  testCases.AccountRegistrationTest - ***TC001_AccountRegistrationTest Finished***
+16:03:46.944 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+16:03:47.133 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+16:03:49.574 [main] INFO  testCases.AccountRegistrationTest - ***Starting TC001_AccountRegistrationTest***
+16:03:49.660 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+16:03:50.153 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+16:03:50.153 [main] INFO  testCases.AccountRegistrationTest - Providing customer details
+16:13:56.423 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+16:13:56.606 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+16:13:59.547 [main] INFO  testCases.AccountRegistrationTest - ***Starting TC001_AccountRegistrationTest***
+16:13:59.626 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+16:14:00.312 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+16:14:00.315 [main] INFO  testCases.AccountRegistrationTest - Providing customer details
+16:28:54.096 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+16:28:54.280 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+16:28:58.405 [main] INFO  testCases.AccountRegistrationTest - ***Starting TC001_AccountRegistrationTest***
+16:28:58.485 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+16:28:59.125 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+16:37:49.482 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+16:37:49.673 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+16:37:52.387 [main] INFO  testCases.AccountRegistrationTest - ***Starting TC001_AccountRegistrationTest***
+16:37:52.449 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+16:37:53.257 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+16:58:26.991 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+16:58:27.207 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+16:58:32.191 [main] INFO  testCases.AccountRegistrationTest - ***Starting TC001_AccountRegistrationTest***
+16:58:32.300 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+16:58:32.867 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+17:00:06.975 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+17:00:07.196 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+17:00:10.017 [main] INFO  testCases.AccountRegistrationTest - ***Starting TC001_AccountRegistrationTest***
+17:00:10.129 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+17:00:10.544 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+17:00:57.693 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+17:00:57.932 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+17:01:00.175 [main] INFO  testCases.AccountRegistrationTest - ***Starting TC001_AccountRegistrationTest***
+17:01:00.290 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+17:01:00.734 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+17:03:27.038 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+17:03:27.265 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+17:03:29.796 [main] INFO  testCases.AccountRegistrationTest - ***Starting TC001_AccountRegistrationTest***
+17:03:29.894 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+17:03:30.385 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+23:32:17.563 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+23:32:17.763 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+23:32:23.307 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+23:32:23.777 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+23:32:23.789 [main] INFO  testCases.AccountRegistrationTest - Providing customer details
+23:35:54.185 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+23:35:54.415 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+23:35:56.674 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+23:35:57.130 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+23:35:57.146 [main] INFO  testCases.AccountRegistrationTest - Providing customer details
+23:49:53.292 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+23:49:53.512 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+23:49:56.067 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+23:49:56.523 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+23:49:56.528 [main] INFO  testCases.AccountRegistrationTest - Providing customer details
+23:51:38.287 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml"
+23:51:38.511 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dnyan\Selenium-workspace\OpencartV121\master.xml
+
+23:51:44.060 [main] INFO  testCases.AccountRegistrationTest - Clicked on my account link
+23:51:45.541 [main] INFO  testCases.AccountRegistrationTest - Clicked on register link
+23:51:45.554 [main] INFO  testCases.AccountRegistrationTest - Providing customer details

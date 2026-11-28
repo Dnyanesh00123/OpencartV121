@@ -19,6 +19,8 @@ public class HomePage extends BasePage {
 	@FindBy (xpath="//a[normalize-space()='Login']")
 	WebElement lnkLogin;
 	
+	@FindBy (xpath="//ul[@class='dropdown-menu dropdown-menu-right']//li[5]")
+	WebElement lnkLogout;
 	
 	
 	public void clickMyaccount() {
@@ -31,5 +33,9 @@ public class HomePage extends BasePage {
 	
 	public void clickLogin() {
 		lnkLogin.click();
+	}
+	
+	public void clickLogout() {
+		lnkLogout.click();
 	}
 }

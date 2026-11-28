@@ -8,6 +8,7 @@
           <include name="verify_account_registration"/>
           <include name="tearDown"/>
           <include name="setUp"/>
+          <include name="verify_emptyFields_Validations"/>
         </methods>
       </class> <!-- testCases.TC001_AccountRegistrationTest -->
     </classes>

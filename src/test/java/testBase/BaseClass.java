@@ -4,12 +4,12 @@ import java.io.File;
 import java.io.FileReader;
 import java.io.IOException;
 import java.net.URI;
-import java.net.URL;
 import java.text.SimpleDateFormat;
 import java.time.Duration;
 import java.util.Date;
 import java.util.Properties;
 
+import org.openqa.selenium.remote.RemoteWebDriver;
 import org.apache.commons.lang3.RandomStringUtils;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -20,10 +20,10 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.firefox.FirefoxOptions;
 import org.openqa.selenium.remote.DesiredCapabilities;
-import org.openqa.selenium.remote.RemoteWebDriver;
-import org.testng.annotations.AfterClass;
-import org.testng.annotations.BeforeClass;
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Parameters;
 
 public class BaseClass {
@@ -32,16 +32,18 @@ public class BaseClass {
 	public Logger logger;
 	public Properties p;
 	
-	@BeforeClass(groups= {"Sanity","Regression","Master"})
+	@BeforeMethod(groups= {"Sanity","Regression","Master"}) // Original implimentation BeforeClass
 	@Parameters({"os","browser"})
-	public void setUp(String os, String br) throws IOException {
+	public void setUp(String os, String br) throws IOException  {
 		
 		//Loading config.properties file
 		FileReader file = new FileReader("./src//test//resources//confi.properties");
 		p = new Properties();
 		p.load(file);
 		
+		//Logs
 		logger = LogManager.getLogger(this.getClass());//log4j2 
+		
 		
 		// Get execution environment
            String executionEnv = p.getProperty("execution_env");
@@ -75,6 +77,7 @@ public class BaseClass {
 		case "edge" : capabilities.setBrowserName("MicrosoftEdge"); break;
 		case "firefox" : capabilities.setBrowserName("firefox"); break;
 		default : System.out.println("No matching browser"); break ;
+						
 		}
 		
 		driver = new RemoteWebDriver(URI.create("http://localhost:4444").toURL(), capabilities);//URL(" http://10.203.99.70:4444/wd/hub")
@@ -86,7 +89,7 @@ public class BaseClass {
 		switch(br.toLowerCase()) {
 		case "chrome": driver = new ChromeDriver(); break;
 		case "edge" : driver = new EdgeDriver(); break;
-		case "firefox" : driver = new FirefoxDriver(); break;
+		case "firefox" : driver = new FirefoxDriver(); break;  //
 		default : System.out.println("Invalid driver"); return;
 		}
 		}
@@ -99,10 +102,16 @@ public class BaseClass {
 		driver.get(p.getProperty("appURL"));// Reading url from properties file
 	}
 	
-	@AfterClass(groups= {"Sanity","Regression","Master"})
+//	@AfterClass(groups= {"Sanity","Regression","Master"}) - Original implimentation
+//	public void tearDown() {
+//		driver.quit();
+//	}
+	
+	@AfterMethod
 	public void tearDown() {
 		driver.quit();
 	}
+	
 	
 	public String randomString() {
 		String generatedstring = RandomStringUtils.secure().nextAlphabetic(5);

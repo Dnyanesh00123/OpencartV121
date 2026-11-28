@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>3/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Thu Aug 13 17:19:07 IST 2026</td>
+<td>Started on:</td><td>Sat Nov 28 14:20:59 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>18 seconds (18246 ms)</td>
+<tr><td>Total time:</td><td>39 seconds (39038 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,17 +76,16 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='testCases.TC001_AccountRegistrationTest.verify_account_registration()'><b>verify_account_registration</b><br>Test class: testCases.TC001_AccountRegistrationTest</td>
-<td><div><pre>java.lang.AssertionError: expected [true] but found [false]
-	at testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:47)
+<td title='testCases.ProductSearchTest.verifySearchWithMultipleProducts()'><b>verifySearchWithMultipleProducts</b><br>Test class: testCases.ProductSearchTest</td>
+<td><div><pre>java.lang.AssertionError: More than one product was not displayed in search results expected [true] but found [false]
+	at testCases.ProductSearchTest.verifySearchWithMultipleProducts(ProductSearchTest.java:79)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace579660439", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace579660439'><pre>java.lang.AssertionError: expected [true] but found [false]
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1929284175", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1929284175'><pre>java.lang.AssertionError: More than one product was not displayed in search results expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1590)
 	at org.testng.Assert.assertTrue(Assert.java:57)
-	at org.testng.Assert.assertTrue(Assert.java:67)
-	at testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:47)
+	at testCases.ProductSearchTest.verifySearchWithMultipleProducts(ProductSearchTest.java:79)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -114,8 +113,32 @@ function toggleAllBoxes() {
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>13</td>
-<td>testCases.TC001_AccountRegistrationTest@1fde5d22</td></tr>
+<td>0</td>
+<td>testCases.ProductSearchTest@676cf48</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.ProductSearchTest.verifySearchWithoutProductName()'><b>verifySearchWithoutProductName</b><br>Test class: testCases.ProductSearchTest</td>
+<td></td>
+<td>0</td>
+<td>testCases.ProductSearchTest@676cf48</td></tr>
+<tr>
+<td title='testCases.ProductSearchTest.verifySearchWithNonExistingProduct()'><b>verifySearchWithNonExistingProduct</b><br>Test class: testCases.ProductSearchTest</td>
+<td></td>
+<td>6</td>
+<td>testCases.ProductSearchTest@676cf48</td></tr>
+<tr>
+<td title='testCases.ProductSearchTest.verifyProductSearchFunctionality()'><b>verifyProductSearchFunctionality</b><br>Test class: testCases.ProductSearchTest</td>
+<td></td>
+<td>8</td>
+<td>testCases.ProductSearchTest@676cf48</td></tr>
 </table><p>
 </body>
 </html>

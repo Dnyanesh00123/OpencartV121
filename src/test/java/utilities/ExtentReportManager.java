@@ -36,6 +36,13 @@ public class ExtentReportManager implements ITestListener {
 	Date dt = new Date();
 	String currentdatetimestamp = df.format(dt);
 	*/	
+		
+		   // DEBUG - check how many times onStart() is called
+	    System.out.println("========== EXTENT onStart ==========");
+	    System.out.println("Test Context: " + testcontext.getName());
+	    System.out.println("Context ID: " + testcontext.hashCode());
+	    System.out.println("====================================");
+		
 	String timestamp = new SimpleDateFormat("yyyy.MM.dd.HH.mm.ss").format(new Date()); //Time stamp
 	repName = "Test-Report-" + timestamp + ".html";
 	sparkReporter = new ExtentSparkReporter(".\\reports\\" + repName);//specify location of the report 
